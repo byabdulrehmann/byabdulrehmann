@@ -94,9 +94,9 @@ A content-based recommender on the TMDB 5000 dataset using plot, genres, keyword
 > **Skills:** NLP · Feature engineering · Text vectorization · Cosine similarity · Data cleaning
 
 ### 🕌 Siraj: Salah Tracker
-**[Repository](https://github.com/byabdulrehmann/Salah-Tracker)** · **[Live demo](https://salah-tracker-psi.vercel.app)**
+**[Repository](https://github.com/byabdulrehmann/Salah-Tracker)** · **[Website](https://siraj-salah.vercel.app)**
 
-A habit-tracking app with streaks, a monthly view and a consistency forecast.
+A salah tracker app for iPhone and Android, built with React Native and Supabase. It works out prayer times on the phone, sends a reminder at each prayer, and logs a prayer in one tap, with streaks, a monthly calendar, weekly charts and Tahajjud. Each person can only see their own record.
 
 > **Skills:** Product design · Database design · Row Level Security · Authentication · Deployment
 
