@@ -64,7 +64,7 @@ Browser automation and scraping with **Selenium, Playwright, Scrapy, BeautifulSo
 
 Finds and segments the main moving objects in a video **without labelled masks**. RGB frames and optical-flow maps run through two parallel encoders aligned with cross-modal contrastive learning, and an attention-guided decoder (CBAM) draws the mask. Evaluated on DAVIS 2016, FBMS and YouTube-Objects, and shipped as a web app for uploading videos and downloading results.
 
-<p align="center"><img src="https://raw.githubusercontent.com/byabdulrehmann/Unsupervised-Video-Object-Segmentation/main/docs/architecture.png" alt="VISE architecture" width="85%" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/byabdulrehmann/Unsupervised-Video-Object-Segmentation/main/docs/vise-result.webp" alt="Three VISE screens: the homepage, the demo video picker and a white mask of two moving people" width="85%" /></p>
 
 > **Skills:** Deep learning · Unsupervised learning · Contrastive learning · Optical flow (RAFT) · Attention modules · Benchmark evaluation · Research writing
 
@@ -97,6 +97,8 @@ A content-based recommender on the TMDB 5000 dataset using plot, genres, keyword
 **[Repository](https://github.com/byabdulrehmann/Salah-Tracker)** · **[Website](https://siraj-salah.vercel.app)**
 
 A salah tracker app for iPhone and Android, built with React Native and Supabase. It works out prayer times on the phone, sends a reminder at each prayer, and logs a prayer in one tap, with streaks, a monthly calendar, weekly charts and Tahajjud. Each person can only see their own record.
+
+<p align="center"><img src="https://raw.githubusercontent.com/byabdulrehmann/Salah-Tracker/main/docs/website.webp" alt="Siraj homepage" width="85%" /></p>
 
 > **Skills:** Product design · Database design · Row Level Security · Authentication · Deployment
 
