@@ -27,9 +27,9 @@ I take AI projects from raw data to a finished product: the model, the back end 
 
 <br>
 
-<img src="assets/project-futsal.webp" width="100%" alt="Futsal match analysis: an illustration of two cameras locating the ball above a pitch">
+<a href="https://github.com/byabdulrehmann/Futsal-Match-Analysis"><img src="assets/project-futsal.webp" width="100%" alt="Futsal match analysis: an illustration of two cameras locating the ball above a pitch"></a>
 
-**Futsal match analysis** turns video from two fixed cameras into passes, shots, possession and a 3D ball path. Combining several detectors raised ball coverage from 61% to 99.6% of frames, with no retraining. Client work, shown as an illustration.<br>
+**[Futsal match analysis](https://github.com/byabdulrehmann/Futsal-Match-Analysis)** turns video from two fixed cameras into passes, shots, possession and a 3D ball path. Combining several detectors raised ball coverage from 61% to 99.6% of frames, with no retraining. Those figures are from the client version, shown here as an illustration. The linked code is a new version I wrote from scratch, tested on simulated matches.<br>
 <sub>Python, YOLO, OpenCV, Three.js, Blender</sub>
 
 <br>
