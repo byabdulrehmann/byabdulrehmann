@@ -1,4 +1,4 @@
-<a href="https://abdulrehmann-portfolio.vercel.app/"><img src="assets/banner.webp" width="100%" alt="Abdul Rehman. I build AI agents, automations and web apps. AI engineer and founder of CodeDrop Labs."></a>
+<a href="https://abdulrehmann-portfolio.vercel.app/"><img src="assets/hero.webp" width="100%" alt="Abdul Rehman. I build AI agents, automations and web apps. AI engineer and founder of CodeDrop Labs. Beside it: Python backtest code, a gold price chart with buy and sell points, and a voice agent diagram."></a>
 
 <p>
 <a href="https://abdulrehmann-portfolio.vercel.app/"><img src="assets/btn-portfolio.webp" height="38" alt="Portfolio"></a>
