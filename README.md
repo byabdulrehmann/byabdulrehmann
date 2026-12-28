@@ -13,35 +13,35 @@ I take AI projects from raw data to a finished product: the model, the back end 
 
 ## Featured projects
 
-<a href="https://github.com/byabdulrehmann/Unsupervised-Video-Object-Segmentation"><img src="assets/vise.webp" width="100%" alt="Video object segmentation: the VISE web app and a white mask of two moving people"></a>
+<a href="https://github.com/byabdulrehmann/Unsupervised-Video-Object-Segmentation"><img src="assets/panel-vise.webp" width="100%" alt="Video object segmentation: the VISE web app and a white mask of two moving people"></a>
 
 **[VISE](https://github.com/byabdulrehmann/Unsupervised-Video-Object-Segmentation)** finds the moving object in a video and cuts it out, frame by frame, with no clicks from the user. It was my final year project and research paper, tested on DAVIS 2016, FBMS and YouTube-Objects.<br>
 <sub>PyTorch, RAFT optical flow, contrastive learning, Flask</sub>
 
 <br>
 
-<a href="https://github.com/byabdulrehmann/trading-journal"><img src="assets/trading-journal.webp" width="100%" alt="AI trading journal: a dashboard with sample trades"></a>
+<a href="https://github.com/byabdulrehmann/trading-journal"><img src="assets/panel-trading-journal.webp" width="100%" alt="AI trading journal: a dashboard with sample trades"></a>
 
 **[AI trading journal](https://github.com/byabdulrehmann/trading-journal)** shows traders what is working and what is costing them money. Its AI coach answers from their own records and cites the trades behind each answer. The source is private, and the picture shows sample trades.<br>
 <sub>Next.js, TypeScript, PostgreSQL, pgvector, Kimi</sub>
 
 <br>
 
-<img src="assets/futsal.webp" width="100%" alt="Futsal match analysis: an illustration of two cameras locating the ball above a pitch">
+<img src="assets/panel-futsal.webp" width="100%" alt="Futsal match analysis: an illustration of two cameras locating the ball above a pitch">
 
 **Futsal match analysis** turns video from two fixed cameras into passes, shots, possession and a 3D ball path. Combining several detectors raised ball coverage from 61% to 99.6% of frames, with no retraining. Client work, shown as an illustration.<br>
 <sub>Python, YOLO, OpenCV, Three.js, Blender</sub>
 
 <br>
 
-<a href="https://github.com/byabdulrehmann/TradBot-I"><img src="assets/tradbot.webp" width="100%" alt="TradBot-I voice assistant: a glowing ring of orange and blue sound lines"></a>
+<a href="https://github.com/byabdulrehmann/TradBot-I"><img src="assets/panel-tradbot.webp" width="100%" alt="TradBot-I voice assistant: a glowing ring of orange and blue sound lines"></a>
 
 **[TradBot-I](https://github.com/byabdulrehmann/TradBot-I)** is a desktop assistant that hears, sees, speaks and controls the computer. Actions that can't be undone need a button press from the user, so the AI can't approve itself. [Watch the demo](https://github.com/byabdulrehmann/TradBot-I/blob/main/docs/jarvis-demo.mp4).<br>
 <sub>Python, Gemini Live API, function calling</sub>
 
 <br>
 
-<a href="https://github.com/byabdulrehmann/Gold-fx-strategies"><img src="assets/gold-backtests.webp" width="100%" alt="Gold and FX backtests: gold candles from 2021 to 2026 with each buy and sell marked, $1,000 growing to $1,431 with the rule and $1,924 with buy and hold"></a>
+<a href="https://github.com/byabdulrehmann/Gold-fx-strategies"><img src="assets/panel-gold-backtests.webp" width="100%" alt="Gold and FX backtests: gold candles from 2021 to 2026 with each buy and sell marked, $1,000 growing to $1,431 with the rule and $1,924 with buy and hold"></a>
 
 **[Gold and FX backtests](https://github.com/byabdulrehmann/Gold-fx-strategies)** test whether well-known trading rules make money after costs. None showed a reliable edge, and the results say so. Daily candles from 2003 to 2026, 15-minute candles from 2021 to 2026.<br>
 <sub>Python, pandas, Matplotlib, pytest</sub>
