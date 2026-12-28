@@ -86,21 +86,16 @@ A performance-analytics platform with an **LLM coach that answers only from the 
 
 > **Skills:** LLM integration · Grounded answers (RAG) · Data analytics · Full-stack development · Authentication & security · End-to-end testing (Playwright)
 
-### 🎬 Movie Recommender System
-**[Repository](https://github.com/byabdulrehmann/Recommender-System)**
+### 📈 Gold and FX Strategy Backtests
+**[Repository](https://github.com/byabdulrehmann/Gold-fx-strategies)** · Python
 
-A content-based recommender on the TMDB 5000 dataset using plot, genres, keywords, cast and director.
+Tests whether well-known trading rules still make money after costs. A 50/200 EWMA crossover on daily gold turned $1,000 into $1,431 from 2021 to 2026, while buying and holding made $1,924. The project also tests day-trading rules in the Asian and New York sessions, and trend and carry on currencies since 2003. None showed a reliable edge. Signals are shifted one day so no trade uses future prices, and automated tests check this.
 
-> **Skills:** NLP · Feature engineering · Text vectorization · Cosine similarity · Data cleaning
+<p align="center"><img src="https://raw.githubusercontent.com/byabdulrehmann/Gold-fx-strategies/main/results/replay.gif" alt="Replay of the gold crossover from 2021 to 2026, with each buy and sell marked and both balances below" width="85%" /></p>
 
-### 🕌 Siraj: Salah Tracker
-**[Repository](https://github.com/byabdulrehmann/Salah-Tracker)** · **[Website](https://siraj-salah.vercel.app)**
+<p align="center"><img src="https://raw.githubusercontent.com/byabdulrehmann/Gold-fx-strategies/main/results/sessions_trades.png" alt="Candlestick charts of one breakout trade in the Asian session and one in New York, with entry, stop and exit" width="85%" /></p>
 
-A salah tracker app for iPhone and Android, built with React Native and Supabase. It works out prayer times on the phone, sends a reminder at each prayer, and logs a prayer in one tap, with streaks, a monthly calendar, weekly charts and Tahajjud. Each person can only see their own record.
-
-<p align="center"><img src="https://raw.githubusercontent.com/byabdulrehmann/Salah-Tracker/main/docs/website.webp" alt="Siraj homepage" width="85%" /></p>
-
-> **Skills:** Product design · Database design · Row Level Security · Authentication · Deployment
+> **Skills:** Backtesting · Time series analysis · Out-of-sample testing · Risk and cost modelling · pandas · Matplotlib · pytest
 
 ### 🏢 CodeDrop Labs Website
 **[Repository](https://github.com/byabdulrehmann/CodeDropLabs)** · **[Live demo](https://v0-codedroplabs.vercel.app)**
