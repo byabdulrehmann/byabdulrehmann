@@ -1,6 +1,6 @@
 <a href="https://abdulrehmann-portfolio.vercel.app/"><img src="assets/banner.webp" width="100%" alt="Abdul Rehman. I build AI agents, automations and web apps. AI engineer and founder of CodeDrop Labs."></a>
 
-I'm an AI engineer with a degree in data science. I've shipped 15+ projects for 10+ clients, from LLM agents and computer vision to browser automation and dashboards. I'm now heading towards fintech.
+I'm an AI engineer with a degree in data science. I've shipped 25+ projects for 10+ clients, from LLM agents and computer vision to browser automation and dashboards. I'm now heading towards fintech.
 
 **[Portfolio](https://abdulrehmann-portfolio.vercel.app/)** &nbsp;·&nbsp; **[CodeDrop Labs](https://codedroplabs.codedroplabs.workers.dev)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/abdulrehmaan/)** &nbsp;·&nbsp; **[Email](mailto:abdulrehman11403@gmail.com)**
 
