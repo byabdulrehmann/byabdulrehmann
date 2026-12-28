@@ -89,7 +89,13 @@ A performance-analytics platform with an **LLM coach that answers only from the 
 ### 📈 Gold and FX Strategy Backtests
 **[Repository](https://github.com/byabdulrehmann/Gold-fx-strategies)** · Python
 
-Tests whether well-known trading rules still make money after costs. A 50/200 EWMA crossover on daily gold turned $1,000 into $1,431 from 2021 to 2026, while buying and holding made $1,924. The project also tests day-trading rules in the Asian and New York sessions, and trend and carry on currencies since 2003. None showed a reliable edge. Signals are shifted one day so no trade uses future prices, and automated tests check this.
+Tests whether well-known trading rules still make money after costs. A 50/200 EWMA crossover on gold turned $1,000 into $1,431, while buying and holding made $1,924. None of the rules showed a reliable edge. Signals are shifted one day so no trade uses future prices, and automated tests check this.
+
+| Test | Timeframe | Period |
+|---|---|---|
+| EWMA crossover on gold | Daily candles | January 2021 to December 2026 |
+| Day trading gold, Asian and New York sessions | 15-minute candles | January 2021 to December 2026 |
+| Trend and carry on gold and currencies | Daily prices, traded weekly | 2003 to 2026 |
 
 <p align="center"><img src="https://raw.githubusercontent.com/byabdulrehmann/Gold-fx-strategies/main/results/replay.gif" alt="Replay of the gold crossover from 2021 to 2026, with each buy and sell marked and both balances below" width="85%" /></p>
 
