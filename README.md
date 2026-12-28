@@ -1,4 +1,4 @@
-<a href="https://abdulrehmann-portfolio.vercel.app/"><img src="assets/cover.webp" width="100%" alt="Abdul Rehman. I build AI agents, automations and web apps."></a>
+<a href="https://abdulrehmann-portfolio.vercel.app/"><img src="assets/cover-lime.webp" width="100%" alt="Abdul Rehman. I build AI agents, automations and web apps."></a>
 
 <p>
 <a href="https://abdulrehmann-portfolio.vercel.app/"><img src="assets/btn-portfolio.webp" height="38" alt="Portfolio"></a>
