@@ -98,7 +98,7 @@ Tests whether well-known trading rules still make money after costs. A 50/200 EW
 > **Skills:** Backtesting · Time series analysis · Out-of-sample testing · Risk and cost modelling · pandas · Matplotlib · pytest
 
 ### 🏢 CodeDrop Labs Website
-**[Repository](https://github.com/byabdulrehmann/CodeDropLabs)** · **[Live demo](https://v0-codedroplabs.vercel.app)**
+**[Live demo](https://codedroplabs.codedroplabs.workers.dev)**
 
 An agency website with an animated hero, a server-validated contact form and an FAQ assistant.
 
