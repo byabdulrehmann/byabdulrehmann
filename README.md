@@ -29,7 +29,7 @@ I take AI projects from raw data to a finished product: the model, the back end 
 
 <a href="https://github.com/byabdulrehmann/Futsal-Match-Analysis"><img src="assets/project-futsal-real.webp" width="100%" alt="Futsal match analysis: ball path and players found by the code in a real football match"></a>
 
-**[Futsal match analysis](https://github.com/byabdulrehmann/Futsal-Match-Analysis)** turns video from two fixed cameras into passes, shots, possession and a 3D ball path. Combining several detectors raised ball coverage from 61% to 99.6% of frames, with no retraining. Those figures are from the client version. The linked code is a new version I wrote from scratch. On a 7-second clip of a real football match it had never seen, it found the ball in all 165 marked frames, typically within 5 cm. The picture shows that result.<br>
+**[Futsal match analysis](https://github.com/byabdulrehmann/Futsal-Match-Analysis)** turns video from two fixed cameras into passes, shots, possession and a 3D ball path. Combining several detectors raised ball coverage from 61% to 99.6% of frames, with no retraining. Those figures are from the client version. The linked code is a new version I wrote from scratch. On a 7-second clip of a real football match it had never seen, it found the ball in all 165 marked frames, typically within 5 cm. The picture shows that result. On 30 seconds of a real handball match filmed by one camera, it placed 73% of the labelled players within 2 m, but could not follow the ball.<br>
 <sub>Python, YOLO, OpenCV, Three.js, Blender</sub>
 
 <br>
